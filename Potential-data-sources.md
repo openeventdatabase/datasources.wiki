@@ -5,7 +5,7 @@ _You can add potential interesting datasources to this page._
 * Etat du traffic routier: http://data.bordeaux-metropole.fr/data.php?layer=CI_TRAFI_L
 * Disponibilité vélos VCUB: http://data.bordeaux-metropole.fr/data.php?layer=CI_VCUB_P
 
->> opendata Rennes (ODbL):
+## opendata Rennes (ODbL):
 * Prévision de travaux: http://www.data.rennes-metropole.fr/les-donnees/catalogue/?tx_icsopendatastore_pi1%5Bpage%5D=4&tx_icsopendatastore_pi1%5Buid%5D=288
 * Disponibilité vélos: http://www.data.rennes-metropole.fr/les-donnees/catalogue/?tx_icsopendatastore_pi1%5Bpage%5D=4&tx_icsopendatastore_pi1%5Buid%5D=66
 * Disponibilité ascenseurs et escalators du métro: http://www.data.rennes-metropole.fr/les-donnees/catalogue/?tx_icsopendatastore_pi1%5Bpage%5D=9&tx_icsopendatastore_pi1%5Buid%5D=101
