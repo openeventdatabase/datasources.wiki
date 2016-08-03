@@ -11,3 +11,8 @@ _You can add potential interesting datasources to this page._
 * Disponibilité ascenseurs et escalators du métro: http://www.data.rennes-metropole.fr/les-donnees/catalogue/?tx_icsopendatastore_pi1%5Bpage%5D=9&tx_icsopendatastore_pi1%5Buid%5D=101
 * Etat du réseau transport public: http://www.data.rennes-metropole.fr/les-donnees/catalogue/?tx_icsopendatastore_pi1%5Bpage%5D=9&tx_icsopendatastore_pi1%5Buid%5D=103
 * Agenda culturel: http://www.data.rennes-metropole.fr/les-donnees/catalogue/?tx_icsopendatastore_pi1%5Bpage%5D=10&tx_icsopendatastore_pi1%5Buid%5D=229
+
+## Météo France (L/O):
+* Niveau de neige: https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=94&id_rubrique=32
+* Prévisions météo (modèle Arpège): https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=130&id_rubrique=51
+
