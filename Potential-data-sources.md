@@ -18,6 +18,13 @@ _You can add potential interesting datasources to this page._
 * Etat du réseau transport public: http://www.data.rennes-metropole.fr/les-donnees/catalogue/?tx_icsopendatastore_pi1%5Bpage%5D=9&tx_icsopendatastore_pi1%5Buid%5D=103
 * Agenda culturel: http://www.data.rennes-metropole.fr/les-donnees/catalogue/?tx_icsopendatastore_pi1%5Bpage%5D=10&tx_icsopendatastore_pi1%5Buid%5D=229
 
+## Opendata Versailles (CC-by 4.0)
+Conditions de circulation:
+* http://www.cavgp.opendata.arcgis.com/datasets/f58091424f38424ba04a2d3933dc979e_2
+* http://www.cavgp.opendata.arcgis.com/datasets/f58091424f38424ba04a2d3933dc979e_1
+* http://www.cavgp.opendata.arcgis.com/datasets/f58091424f38424ba04a2d3933dc979e_0
+* http://www.cavgp.opendata.arcgis.com/datasets/e63ec72b34b84bca844c0f0393b03421_0
+
 ## Météo France (L/O):
 * Niveau de neige: https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=94&id_rubrique=32
 * Prévisions météo (modèle Arpège): https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=130&id_rubrique=51
