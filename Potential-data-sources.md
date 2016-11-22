@@ -29,3 +29,5 @@ Conditions de circulation:
 * Niveau de neige: https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=94&id_rubrique=32
 * Prévisions météo (modèle Arpège): https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=130&id_rubrique=51
 
+## Perturbations routières sur les routes départementales du VAR (L/O)
+* http://opendata.regionpaca.fr/donnees/detail/perturbations-routieres-sur-les-routes-departementales-du-var.html
