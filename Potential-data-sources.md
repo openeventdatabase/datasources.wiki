@@ -1,7 +1,7 @@
 _You can add potential interesting datasources to this page._
 
-## Agenda du Libre
-* http://www.agendadulibre.org/maps.json
+## Agenda du Libre : ajouté
+_* http://www.agendadulibre.org/maps.json_
 
 ## NASA
 * Eclipses: http://eclipse.gsfc.nasa.gov/solar.html
